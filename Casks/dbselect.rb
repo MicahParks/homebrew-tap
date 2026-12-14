@@ -1,9 +1,9 @@
 cask "dbselect" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.0.1"
-  sha256 arm:   "0069be60d5eb7f6cc8515a643bc8bd9b9dca5cb9b061b3f22e98e30c9126de11",
-         intel: "b7707211c1df2b4749283a49b1f361d964dfc925af85a462dca33d6cab83edd5"
+  version "1.1.0"
+  sha256 arm:   "64dfa0447ac5fd14f1e579c99080fb1d5503335d5a574efa8eeffa082e09eba2",
+         intel: "f505183c27c7ac334ff9cf331ebbe0384ad494616f6c9fe2cbfa769de94b4423"
 
   url "https://dl.dbselect.app/builds/#{version}/dbSelect-#{version}-mac-#{arch}.dmg"
   name "dbSelect"
